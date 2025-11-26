@@ -54,7 +54,7 @@ export const getBotResponse = async (history: GeminiContent[], newUserMessage: s
 
   try {
     const response = await ai.models.generateContent({
-      model: 'gemini-2.5-flash',
+      model: 'gemini-2.0-flash',
       contents: [...history, { role: 'user', parts: [{ text: newUserMessage }] }],
       config: {
         systemInstruction: SYSTEM_INSTRUCTION,
